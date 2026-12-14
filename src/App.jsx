@@ -16,7 +16,7 @@ export default function App() {
         <Route index element={<HomePage />} />
         <Route path="projects" element={<ProjectsPage />} />
         <Route path="projects/:projectId" element={<ProjectDetailPage />} />
-        {/* <Route path="about" element={<AboutPage />} /> */}
+        <Route path="about" element={<AboutPage />} />
         {/* <Route path="process" element={<ProcessPage />} /> */}
         {/* <Route path="testimonials" element={<TestimonialsPage />} /> */}
         {/* <Route path="contact" element={<ContactPage />} /> */}

@@ -1,6 +1,13 @@
-import { propertyCategories } from '../../data/properties';
+import { useMemo } from 'react';
+import { getPropertyCategories, propertiesData } from '../../data/properties';
 
-export function PropertyFilterTabs({ activeFilter, onChange }) {
+export function PropertyFilterTabs({
+  activeFilter,
+  onChange,
+  items = propertiesData,
+}) {
+  const categories = useMemo(() => getPropertyCategories(items), [items]);
+
   return (
     <div
       role="tablist"
@@ -8,7 +15,7 @@ export function PropertyFilterTabs({ activeFilter, onChange }) {
       className="inline-flex flex-wrap gap-2 p-1.5 theme-bg-card border theme-border self-start lg:self-end"
       style={{ borderRadius: 'var(--radius-card)' }}
     >
-      {propertyCategories.map((cat) => {
+      {categories.map((cat) => {
         const isActive = activeFilter === cat.key;
         return (
           <button
@@ -17,7 +24,7 @@ export function PropertyFilterTabs({ activeFilter, onChange }) {
             role="tab"
             aria-selected={isActive}
             onClick={() => onChange(cat.key)}
-            className={`px-4 py-2 theme-btn text-xs font-semibold uppercase tracking-[0.14em] cursor-pointer ${
+            className={`px-4 py-2 theme-btn text-xs font-semibold uppercase tracking-[0.14em] cursor-pointer whitespace-nowrap ${
               isActive
                 ? 'theme-accent-bg'
                 : 'theme-text-muted hover:opacity-80'

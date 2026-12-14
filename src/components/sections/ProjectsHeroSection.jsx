@@ -1,12 +1,14 @@
 import { Link } from 'react-router-dom';
 import { useModals } from '../../context/useModals';
-import { propertiesData } from '../../data/properties';
+import { getPropertyStats, propertiesData } from '../../data/properties';
 import { Button } from '../ui/Button';
 import { Container } from '../ui/Container';
 
 export function ProjectsHeroSection() {
   const { openConsultModal, openProjectModal } = useModals();
 
+  const stats = getPropertyStats(propertiesData);
+  const padCount = (n) => String(n).padStart(2, '0');
   const featuredSkywalk = propertiesData.find((p) => p.id === 'kdms-skywalk');
   const featuredVilla = propertiesData.find((p) => p.id === 'apna-aashiyana');
 
@@ -151,7 +153,7 @@ export function ProjectsHeroSection() {
                       100%
                     </p>
                     <span className="text-[10px] uppercase tracking-[0.14em] text-white/80 font-semibold whitespace-nowrap">
-                      06 Sold Out
+                      {padCount(stats.soldOutCount)} Sold Out
                     </span>
                   </div>
                   <p className="text-[11px] uppercase tracking-[0.15em] text-white/90 mt-2.5 leading-relaxed">
@@ -197,7 +199,7 @@ export function ProjectsHeroSection() {
                 <div className="bg-[#FDF2F2] border border-[#9B1B1B]/20 rounded-[1.25rem] px-2 py-3.5 grid grid-cols-3 text-center divide-x divide-[#9B1B1B]/15">
                   <div className="px-1">
                     <p className="theme-display text-xl font-semibold text-[#9B1B1B] leading-none">
-                      02
+                      {padCount(stats.villaCount)}
                     </p>
                     <p className="text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.06em] text-[#574F4D] mt-1 font-semibold">
                       Villas
@@ -205,7 +207,7 @@ export function ProjectsHeroSection() {
                   </div>
                   <div className="px-1">
                     <p className="theme-display text-xl font-semibold text-[#9B1B1B] leading-none">
-                      03
+                      {padCount(stats.plotCount)}
                     </p>
                     <p className="text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.06em] text-[#574F4D] mt-1 font-semibold">
                       Plots
@@ -213,7 +215,7 @@ export function ProjectsHeroSection() {
                   </div>
                   <div className="px-1">
                     <p className="theme-display text-xl font-semibold text-[#9B1B1B] leading-none">
-                      03
+                      {padCount(stats.apartmentCount)}
                     </p>
                     <p className="text-[8.5px] sm:text-[9.5px] uppercase tracking-[0.06em] text-[#574F4D] mt-1 font-semibold">
                       Apartments

@@ -79,11 +79,46 @@ export const propertiesData = [
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85',
     desc: 'Thoughtfully designed family residences combining serene neighborhood planning with accessible luxury.',
   },
+
 ];
 
-export const propertyCategories = [
-  { key: 'all', label: 'All (8)' },
+export const propertyCategoryMeta = [
+  { key: 'all', label: 'All' },
   { key: 'Villa', label: 'Villas' },
   { key: 'Plot', label: 'Plots' },
   { key: 'Apartment', label: 'Apartments' },
 ];
+
+export function getPropertyCategories(items = propertiesData) {
+  return propertyCategoryMeta.map((cat) => {
+    const count =
+      cat.key === 'all'
+        ? items.length
+        : items.filter((item) => item.category === cat.key).length;
+
+    return {
+      ...cat,
+      count,
+      label: `${cat.label} (${count})`,
+    };
+  });
+}
+
+export function getPropertyStats(items = propertiesData) {
+  const soldOutCount = items.filter((item) =>
+    item.status.toLowerCase().includes('sold out')
+  ).length;
+  const villaCount = items.filter((item) => item.category === 'Villa').length;
+  const plotCount = items.filter((item) => item.category === 'Plot').length;
+  const apartmentCount = items.filter(
+    (item) => item.category === 'Apartment'
+  ).length;
+
+  return {
+    total: items.length,
+    soldOutCount,
+    villaCount,
+    plotCount,
+    apartmentCount,
+  };
+}
