@@ -9,7 +9,7 @@ export function MobileDrawer({ isOpen, onClose, onBookConsult }) {
   if (!isOpen) return null;
 
   return (
-    <div className="lg:hidden theme-bg-primary border-t theme-border px-6 py-5 space-y-3">
+    <div className="lg:hidden mt-2.5 max-w-[1360px] mx-auto rounded-3xl bg-[#FBF9F6]/98 backdrop-blur-lg border border-[#E6DFD7] shadow-2xl px-6 py-5 space-y-3 animate-reveal">
       <nav
         aria-label="Mobile Navigation"
         className="flex flex-col space-y-1 text-xs font-semibold uppercase tracking-[0.14em]"

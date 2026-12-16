@@ -414,4 +414,87 @@ export const servicesData = [
       },
     ],
   },
+  {
+    num: '06',
+    slug: 'market-research-feasibility',
+    title: 'Market Research & Feasibility Advisory',
+    shortLabel: 'Market Research & Feasibility',
+    tagline: 'Demand Studies, Valuations & Viability',
+    shortDesc:
+      'Data-backed feasibility modeling, catchment benchmarking, and strategic asset valuation advisory in Jaipur.',
+    heroItalic: 'Data-Led Project Viability.',
+    overview:
+      'JDB Market Research & Feasibility Advisory equips developers, landowners, and investors with micro-market demand intelligence, multi-scenario financial modeling, highest-and-best-use studies, and disciplined valuations before committing capital.',
+    image:
+      'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=85',
+    icon: 'chart',
+    audience: 'Developers, Institutional Investors & Landowners',
+    engagementModel: 'Feasibility Studies · Financial Modeling & Valuations',
+    metrics: [
+      {
+        value: '8',
+        label: 'Feasibility Dimensions',
+        note: 'Evaluating location, demand-supply, product mix, pricing, phasing, IRR, sensitivity, and exit risk.',
+      },
+      {
+        value: '11+',
+        label: 'Portfolio Benchmarks',
+        note: 'Ground-level buyer and absorption learnings across our 11+ Jaipur project associations.',
+      },
+      {
+        value: '20+',
+        label: 'Catchment Parameters',
+        note: 'Analyzing income profiles, ticket-size elasticity, FSI norms, infrastructure corridors, and supply.',
+      },
+      {
+        value: '25+',
+        label: 'Valuation Indicators',
+        note: 'Rigorous income, comparable-sales, and residual modeling supporting confident investment decisions.',
+      },
+    ],
+    capabilities: [
+      {
+        num: '01',
+        title: 'Market & Demand-Supply Analysis',
+        desc: 'Evaluating Jaipur micro-market absorption velocity, ticket-size elasticity, upcoming supply pipelines, and buyer demographics.',
+      },
+      {
+        num: '02',
+        title: 'Financial Feasibility & DCF Modeling',
+        desc: 'Multi-scenario cash-flow modeling, IRR and margin sensitivity analyses, and phase-wise capital planning before launch.',
+      },
+      {
+        num: '03',
+        title: 'Highest & Best Use Assessment',
+        desc: 'Determining the optimal asset mix—plotted townships, villas, housing, or retail—tailored to site frontage and JDA zoning.',
+      },
+      {
+        num: '04',
+        title: 'Strategic Valuations & Bid Support',
+        desc: 'Independent market valuations, residual land appraisals, and asset due diligence for developers, lenders, and investors.',
+      },
+    ],
+    faqs: [
+      {
+        q: 'What does Market Research & Feasibility Advisory include before a project launch?',
+        a: 'It combines demographic and catchment profiling, competitor supply benchmarking, buyer pricing elasticity, optimal unit mix recommendations, and detailed cash-flow feasibility projections so developers launch with market conviction.',
+      },
+      {
+        q: 'Why is a Highest & Best Use study important for land parcels in Jaipur?',
+        a: 'A Highest & Best Use assessment evaluates JDA zoning, surrounding corridor growth, road connectivity, and end-user demand to determine whether plotted residential, villas, apartments, retail, or mixed-use unlocks superior risk-adjusted returns.',
+      },
+      {
+        q: 'How does financial feasibility modeling reduce developer and investor risk?',
+        a: 'By stress-testing construction costs, absorption pace, phasing calendars, and price realizations across conservative and base scenarios, financial modeling highlights breakeven thresholds and working-capital needs early.',
+      },
+      {
+        q: 'Which valuation methodologies does JDB Group apply for real estate assets?',
+        a: 'Depending on asset maturity and purpose, we apply comparable market benchmarking, discounted cash-flow (DCF) / income capitalization approaches, and residual land valuation models.',
+      },
+      {
+        q: 'Who typically engages JDB Group for Strategic Advisory & Feasibility studies?',
+        a: 'We advise residential and commercial developers, landowners evaluating JD/JV structures, family offices, and institutional investors assessing new land acquisitions or project turnarounds across Jaipur.',
+      },
+    ],
+  },
 ];

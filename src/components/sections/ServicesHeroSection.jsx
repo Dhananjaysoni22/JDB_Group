@@ -8,6 +8,8 @@ import { Container } from '../ui/Container';
 export function ServicesHeroSection() {
   const { openConsultModal } = useModals();
 
+  const totalLabel = String(servicesData.length).padStart(2, '0');
+
   const scrollToVertical = (slug) => {
     const el = document.getElementById(`service-${slug}`);
     if (el) {
@@ -62,8 +64,9 @@ export function ServicesHeroSection() {
 
             <p className="text-sm sm:text-base leading-[1.85] text-[#574F4D] font-light max-w-2xl">
               From exclusive residential sales mandates and open-market transactions
-              to integrated business solutions, retail leasing, and strategic land
-              structuring—JDB Group delivers disciplined execution across Jaipur.
+              to business solutions, retail leasing, strategic land structuring, and
+              market research &amp; feasibility advisory—JDB Group delivers disciplined
+              execution across Jaipur.
             </p>
 
             {/* Royal Diamond Ornament Rule */}
@@ -73,7 +76,7 @@ export function ServicesHeroSection() {
                 <span className="w-1 h-1 bg-[#9B1B1B]" />
               </span>
               <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9B1B1B]">
-                05 Integrated Real Estate Verticals
+                {totalLabel} Integrated Real Estate Verticals
               </span>
             </div>
 
@@ -89,7 +92,7 @@ export function ServicesHeroSection() {
                 variant="outline"
                 className="px-8 py-4 tracking-[0.18em]"
               >
-                Explore All 05 Verticals
+                Explore All {totalLabel} Verticals
               </Button>
             </div>
           </div>

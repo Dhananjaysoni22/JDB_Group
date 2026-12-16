@@ -17,7 +17,7 @@ export function ServicesShowcaseSection() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
           <SectionHeader
             eyebrow="Comprehensive Capabilities"
-            title="Five Pillars of"
+            title="Six Pillars of"
             italicTitle="Real Estate Execution"
           />
           <p className="text-sm sm:text-[15px] theme-text-muted font-light max-w-md leading-relaxed">

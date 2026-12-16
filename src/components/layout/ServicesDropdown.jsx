@@ -7,7 +7,7 @@ export function ServicesDropdown({ isOpen, onClose }) {
 
   return (
     <div
-      className="absolute left-1/2 -translate-x-1/2 top-full pt-2.5 z-50 w-[300px] max-w-[90vw]"
+      className="absolute left-1/2 -translate-x-1/2 top-full pt-4 z-50 w-[330px] max-w-[92vw]"
       role="region"
       aria-label="JDB Group Services Menu"
     >

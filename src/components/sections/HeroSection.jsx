@@ -1,9 +1,9 @@
-import { useEffect, useState } from 'react';
-import { useModals } from '../../context/useModals';
-import { propertiesData } from '../../data/properties';
-import { Button } from '../ui/Button';
-import { Container } from '../ui/Container';
-import { RoyalOrnament } from '../ui/RoyalOrnament';
+import { useEffect, useState } from "react";
+import { useModals } from "../../context/useModals";
+import { propertiesData } from "../../data/properties";
+import { Button } from "../ui/Button";
+import { Container } from "../ui/Container";
+import { RoyalOrnament } from "../ui/RoyalOrnament";
 
 export function HeroSection() {
   const { openConsultModal, openProjectModal } = useModals();
@@ -61,16 +61,19 @@ export function HeroSection() {
             </h1>
 
             <p className="text-base sm:text-[17px] leading-[1.8] text-[#574F4D] font-light max-w-xl">
-              JDB Group partners with developers and builders across Jaipur to plan,
-              position, and scale market-ready real estate projects through
-              research-backed strategy, branding, and end-to-end sales execution.
+              JDB Group partners with developers and builders across Jaipur to
+              plan, position, and scale market-ready real estate projects
+              through research-backed strategy, branding, and end-to-end sales
+              execution.
             </p>
 
             <RoyalOrnament variant="hero" />
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
               <Button
-                onClick={() => openConsultModal('Developer Strategic Partnership')}
+                onClick={() =>
+                  openConsultModal("Developer Strategic Partnership")
+                }
                 className="px-8 py-4 tracking-[0.18em]"
               >
                 Book Consultation
@@ -104,11 +107,13 @@ export function HeroSection() {
                         onError={(e) => {
                           e.currentTarget.onerror = null;
                           e.currentTarget.src = `https://placehold.co/800x1050/FDF2F2/9B1B1B?text=${encodeURIComponent(
-                            project.name
+                            project.name,
                           )}`;
                         }}
                         className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ease-in-out ${
-                          isActive ? 'opacity-100' : 'opacity-0 pointer-events-none'
+                          isActive
+                            ? "opacity-100"
+                            : "opacity-0 pointer-events-none"
                         }`}
                       />
                     );
@@ -132,8 +137,8 @@ export function HeroSection() {
                       className="block w-full text-right group cursor-pointer focus:outline-none"
                     >
                       <span className="block text-[9.5px] uppercase tracking-[0.18em] text-white/75 font-semibold">
-                        {String(activeIndex + 1).padStart(2, '0')} /{' '}
-                        {String(totalProjects).padStart(2, '0')} · Jaipur
+                        {String(activeIndex + 1).padStart(2, "0")} /{" "}
+                        {String(totalProjects).padStart(2, "0")} · Jaipur
                       </span>
                       <span className="block theme-display text-xl sm:text-2xl font-semibold text-white leading-tight mt-0.5 group-hover:text-rose-200 transition-colors">
                         {currentProject.name}
@@ -162,8 +167,8 @@ export function HeroSection() {
                             aria-label={`Show ${project.name}`}
                             className={`h-1.5 rounded-full transition-all cursor-pointer ${
                               idx === activeIndex
-                                ? 'w-4 bg-white'
-                                : 'w-1.5 bg-white/45 hover:bg-white/75'
+                                ? "w-4 bg-white"
+                                : "w-1.5 bg-white/45 hover:bg-white/75"
                             }`}
                           />
                         ))}
@@ -182,7 +187,7 @@ export function HeroSection() {
               </div>
 
               {/* Floating Heritage Seal */}
-              <div className="absolute -bottom-5 -left-4 sm:-left-8 z-20 bg-white border border-[#9B1B1B]/25 rounded-2xl px-6 py-4 shadow-xl">
+              <div className="absolute -bottom-1 -left-4 sm:-left-8 z-20 bg-white border border-[#9B1B1B]/25 rounded-2xl px-6 py-4 shadow-xl">
                 <p className="theme-display italic text-3xl font-semibold text-[#9B1B1B] leading-none">
                   24+ Years
                 </p>

@@ -25,7 +25,7 @@ export function ServiceDetailPage() {
             Service <span className="italic theme-accent-text">Unavailable</span>
           </h1>
           <p className="text-sm theme-text-muted font-light leading-relaxed">
-            The requested advisory service could not be located. Explore all five
+            The requested advisory service could not be located. Explore all six
             JDB Group service verticals below.
           </p>
           <Button to="/services" className="px-7 py-3.5">
@@ -254,7 +254,7 @@ export function ServiceDetailPage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
             {otherServices.map((item) => (
               <Link key={item.slug} to={`/services/${item.slug}`} className="block">
                 <HeritageCard className="p-6 h-full flex flex-col justify-between group">
