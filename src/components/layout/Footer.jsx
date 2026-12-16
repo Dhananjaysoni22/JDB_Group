@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { servicesData } from '../../data/servicesData';
 import { siteConfig } from '../../data/siteConfig';
 import { Container } from '../ui/Container';
 import { Modal } from '../ui/Modal';
@@ -46,42 +47,20 @@ export function Footer() {
           <div className="absolute inset-0 bg-gradient-to-t from-[#F4EFEA]/70 via-transparent to-[#F4EFEA]/60" />
         </div>
 
-        {/* Main 4-Column Footer */}
+        {/* Main 5-Column Footer */}
         <Container className="relative z-10 py-14 sm:py-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-0">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-0">
             {/* Column 1: Brand Crest, Description & Contact */}
-            <div className="lg:col-span-4 lg:pr-10 space-y-5">
-              <Link to="/" className="inline-flex items-center gap-3.5 group">
-                {/* Diamond Upward-Arrow Emblem */}
-                <svg
-                  className="w-11 h-11 shrink-0"
-                  viewBox="0 0 48 48"
-                  fill="none"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M24 4L42 22C43.1 23.1 43.1 24.9 42 26L26 42C24.9 43.1 23.1 43.1 22 42L6 26C4.9 24.9 4.9 23.1 6 22L24 4Z"
-                    fill="#9B1B1B"
-                  />
-                  <path
-                    d="M24 4L42 22C43.1 23.1 43.1 24.9 42 26L26 42L24 4Z"
-                    fill="#C81E1E"
-                    fillOpacity="0.55"
-                  />
-                  <path
-                    d="M24 12L32 21H27V36H21V21H16L24 12Z"
-                    fill="#FFFFFF"
-                  />
-                </svg>
-
-                <div>
-                  <span className="block theme-display font-bold text-3xl leading-none tracking-tight text-[#9B1B1B]">
-                    {siteConfig.brandName}
-                  </span>
-                  <span className="block text-xs font-medium tracking-[0.06em] text-[#574F4D] mt-0.5">
-                    {siteConfig.footerTagline}
-                  </span>
-                </div>
+            <div className="sm:col-span-2 lg:col-span-3 lg:pr-7 space-y-5">
+              <Link to="/" className="inline-flex flex-col items-start gap-2 group">
+                <img
+                  src="/jdb-logo.png"
+                  alt={`${siteConfig.brandName} ${siteConfig.brandHighlight}`}
+                  className="h-11 sm:h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02]"
+                />
+                <span className="text-[11px] font-medium tracking-[0.14em] uppercase text-[#574F4D]">
+                  {siteConfig.footerTagline}
+                </span>
               </Link>
 
               <p className="text-sm leading-relaxed text-[#574F4D] font-light max-w-xs">
@@ -122,18 +101,18 @@ export function Footer() {
             </div>
 
             {/* Column 2: Quick Links */}
-            <div className="lg:col-span-2 lg:border-l lg:border-[#E6DFD7] lg:px-7">
+            <div className="lg:col-span-2 lg:border-l lg:border-[#E6DFD7] lg:px-5">
               <h3 className="text-sm font-bold text-[#1A1615] tracking-wide mb-4">
                 Quick Links
               </h3>
-              <ul className="space-y-2.5 text-sm text-[#574F4D]">
+              <ul className="space-y-2.5 text-[13.5px] text-[#574F4D]">
                 {siteConfig.footerLinks.map((link) => (
                   <li key={link.to}>
                     <Link
                       to={link.to}
-                      className="inline-flex items-center gap-2.5 hover:text-[#9B1B1B] transition-colors group"
+                      className="inline-flex items-start gap-2 hover:text-[#9B1B1B] transition-colors group"
                     >
-                      <span className="text-[#9B1B1B] text-xs transition-transform group-hover:translate-x-0.5">
+                      <span className="text-[#9B1B1B] text-xs mt-0.5 transition-transform group-hover:translate-x-0.5">
                         →
                       </span>
                       <span>{link.label}</span>
@@ -143,19 +122,41 @@ export function Footer() {
               </ul>
             </div>
 
-            {/* Column 3: Our Projects */}
-            <div className="lg:col-span-2 lg:border-l lg:border-[#E6DFD7] lg:px-7">
+            {/* Column 3: Our Services */}
+            <div className="lg:col-span-2 lg:border-l lg:border-[#E6DFD7] lg:px-5">
+              <h3 className="text-sm font-bold text-[#1A1615] tracking-wide mb-4">
+                Our Services
+              </h3>
+              <ul className="space-y-2.5 text-[13.5px] text-[#574F4D]">
+                {servicesData.map((service) => (
+                  <li key={service.slug}>
+                    <Link
+                      to={`/services/${service.slug}`}
+                      className="inline-flex items-start gap-2 hover:text-[#9B1B1B] transition-colors group"
+                    >
+                      <span className="text-[#9B1B1B] text-xs mt-0.5 transition-transform group-hover:translate-x-0.5 shrink-0">
+                        →
+                      </span>
+                      <span className="leading-snug">{service.shortLabel}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            {/* Column 4: Our Projects */}
+            <div className="lg:col-span-2 lg:border-l lg:border-[#E6DFD7] lg:px-5">
               <h3 className="text-sm font-bold text-[#1A1615] tracking-wide mb-4">
                 Our Projects
               </h3>
-              <ul className="space-y-2.5 text-sm text-[#574F4D]">
+              <ul className="space-y-2.5 text-[13.5px] text-[#574F4D]">
                 {siteConfig.footerProjects.map((project) => (
                   <li key={project.to}>
                     <Link
                       to={project.to}
-                      className="inline-flex items-center gap-2.5 hover:text-[#9B1B1B] transition-colors group whitespace-nowrap"
+                      className="inline-flex items-start gap-2 hover:text-[#9B1B1B] transition-colors group"
                     >
-                      <span className="text-[#9B1B1B] text-xs transition-transform group-hover:translate-x-0.5">
+                      <span className="text-[#9B1B1B] text-xs mt-0.5 transition-transform group-hover:translate-x-0.5 shrink-0">
                         →
                       </span>
                       <span>{project.label}</span>
@@ -165,8 +166,8 @@ export function Footer() {
               </ul>
             </div>
 
-            {/* Column 4: Subscribe Newsletter */}
-            <div className="lg:col-span-4 lg:border-l lg:border-[#E6DFD7] lg:pl-8">
+            {/* Column 5: Subscribe Newsletter */}
+            <div className="lg:col-span-3 lg:border-l lg:border-[#E6DFD7] lg:pl-7">
               <h3 className="text-sm font-bold text-[#1A1615] tracking-wide mb-2">
                 Subscribe
               </h3>
@@ -216,6 +217,30 @@ export function Footer() {
                   ✓ Thank you for subscribing to JDB Group project updates.
                 </p>
               )}
+
+              {/* JDA & RERA Regulatory Approval Seals */}
+              <div className="mt-6 pt-5 border-t border-[#E6DFD7] flex items-center gap-4">
+                <img
+                  src="/jda-seal.png"
+                  alt="JDA Approved — Jaipur Development Authority"
+                  loading="lazy"
+                  className="w-14 h-14 sm:w-16 sm:h-16 object-contain shrink-0 drop-shadow-xs"
+                />
+                <img
+                  src="/rera-seal.png"
+                  alt="RERA Approved"
+                  loading="lazy"
+                  className="w-14 h-14 sm:w-16 sm:h-16 object-contain shrink-0 drop-shadow-xs"
+                />
+                <div className="min-w-0">
+                  <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#9B1B1B]">
+                    Verified Compliance
+                  </p>
+                  <p className="text-[11.5px] text-[#574F4D] font-light leading-snug mt-0.5">
+                    JDA Approved &amp; RERA Compliant Developments
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </Container>

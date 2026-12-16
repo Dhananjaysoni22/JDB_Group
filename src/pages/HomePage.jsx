@@ -1,8 +1,10 @@
 import { AboutSection } from '../components/sections/AboutSection';
+import { AwardsSection } from '../components/sections/AwardsSection';
 import { ContactSection } from '../components/sections/ContactSection';
 import { HeroSection } from '../components/sections/HeroSection';
 import { PillarsSection } from '../components/sections/PillarsSection';
 import { ProcessSection } from '../components/sections/ProcessSection';
+import { ProjectLogosSection } from '../components/sections/ProjectLogosSection';
 import { ProjectsSection } from '../components/sections/ProjectsSection';
 import { TestimonialsSection } from '../components/sections/TestimonialsSection';
 
@@ -14,7 +16,9 @@ export function HomePage() {
       <AboutSection variant="primary" />
       <ProjectsSection variant="secondary" />
       <ProcessSection variant="primary" />
-      <TestimonialsSection variant="secondary" />
+      <AwardsSection variant="secondary" />
+      <TestimonialsSection variant="primary" />
+      <ProjectLogosSection />
       <ContactSection variant="primary" bordered={false} />
     </>
   );

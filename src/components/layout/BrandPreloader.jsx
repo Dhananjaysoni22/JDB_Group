@@ -43,39 +43,16 @@ export function BrandPreloader() {
 
       {/* Centered Royal Heritage Brand Crest */}
       <div className="relative z-10 flex flex-col items-center text-center px-6 animate-crest">
-        {/* Outer Delicate Ring + JDB Emblem */}
-        <div className="relative w-24 h-24 rounded-full border border-[#9B1B1B]/25 bg-white shadow-xl flex items-center justify-center mb-6">
-          <span
-            className="absolute inset-1.5 rounded-full border border-[#9B1B1B]/15 animate-ping"
-            style={{ animationDuration: '2.2s' }}
-            aria-hidden="true"
+        {/* Official JDB Logo Crest */}
+        <div className="relative px-8 py-5 rounded-2xl border border-[#9B1B1B]/20 bg-white shadow-xl mb-6">
+          <img
+            src="/jdb-logo.png"
+            alt={`${siteConfig.brandName} ${siteConfig.brandHighlight}`}
+            className="h-14 sm:h-16 w-auto mx-auto object-contain"
           />
-          <svg
-            className="w-12 h-12 relative z-10"
-            viewBox="0 0 48 48"
-            fill="none"
-            aria-hidden="true"
-          >
-            <path
-              d="M24 4L42 22C43.1 23.1 43.1 24.9 42 26L26 42C24.9 43.1 23.1 43.1 22 42L6 26C4.9 24.9 4.9 23.1 6 22L24 4Z"
-              fill="#9B1B1B"
-            />
-            <path
-              d="M24 4L42 22C43.1 23.1 43.1 24.9 42 26L26 42L24 4Z"
-              fill="#C81E1E"
-              fillOpacity="0.55"
-            />
-            <path d="M24 12L32 21H27V36H21V21H16L24 12Z" fill="#FFFFFF" />
-          </svg>
         </div>
 
-        {/* Brand Wordmark */}
-        <p className="theme-display font-semibold text-4xl sm:text-5xl leading-none tracking-tight text-[#1A1615]">
-          {siteConfig.brandName}{' '}
-          <span className="text-[#9B1B1B]">{siteConfig.brandHighlight}</span>
-        </p>
-
-        <p className="text-[11px] uppercase tracking-[0.26em] text-[#574F4D] font-medium mt-2.5">
+        <p className="text-[11px] uppercase tracking-[0.26em] text-[#574F4D] font-medium">
           {siteConfig.tagline} · Jaipur
         </p>
 

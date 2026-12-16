@@ -30,17 +30,19 @@ export const siteConfig = {
   copyright: '© 2026 JDB Group. All Rights Reserved.',
   navLinks: [
     { label: 'Home', to: '/', end: true },
+    { label: 'Services', to: '/services', hasDropdown: true },
     { label: 'Projects', to: '/projects' },
     { label: 'About Us', to: '/about' },
-    { label: 'Process', to: '/process' },
-    { label: 'Testimonials', to: '/testimonials' },
+    // { label: 'Process', to: '/process' },
+    // { label: 'Testimonials', to: '/testimonials' },
     { label: 'Contact Us', to: '/contact' },
   ],
   footerLinks: [
     { label: 'Home', to: '/' },
+    { label: 'Services', to: '/services' },
     { label: 'Projects', to: '/projects' },
     { label: 'About Us', to: '/about' },
-    { label: 'Testimonials', to: '/testimonials' },
+    // { label: 'Testimonials', to: '/testimonials' },
     { label: 'Contact Us', to: '/contact' },
   ],
   footerProjects: [

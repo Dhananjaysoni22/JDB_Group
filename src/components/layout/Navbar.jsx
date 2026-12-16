@@ -1,17 +1,35 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { useModals } from '../../context/useModals';
 import { siteConfig } from '../../data/siteConfig';
 import { Container } from '../ui/Container';
 import { BrandLogo } from './BrandLogo';
 import { MobileDrawer } from './MobileDrawer';
+import { ServicesDropdown } from './ServicesDropdown';
 
 export function Navbar() {
   const { pathname } = useLocation();
   const [mobileOpenPath, setMobileOpenPath] = useState(null);
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const closeTimerRef = useRef(null);
   const { openConsultModal } = useModals();
 
   const mobileOpen = mobileOpenPath === pathname;
+
+  useEffect(() => {
+    return () => {
+      if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!servicesOpen) return undefined;
+    const handleKey = (e) => {
+      if (e.key === 'Escape') setServicesOpen(false);
+    };
+    document.addEventListener('keydown', handleKey);
+    return () => document.removeEventListener('keydown', handleKey);
+  }, [servicesOpen]);
 
   const toggleMobileMenu = () => {
     setMobileOpenPath((prev) => (prev === pathname ? null : pathname));
@@ -19,6 +37,29 @@ export function Navbar() {
 
   const closeMobileMenu = () => {
     setMobileOpenPath(null);
+  };
+
+  const openServicesMenu = () => {
+    if (closeTimerRef.current) {
+      clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+    setServicesOpen(true);
+  };
+
+  const scheduleCloseServicesMenu = () => {
+    if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
+    closeTimerRef.current = setTimeout(() => {
+      setServicesOpen(false);
+    }, 130);
+  };
+
+  const closeServicesImmediate = () => {
+    if (closeTimerRef.current) {
+      clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+    setServicesOpen(false);
   };
 
   return (
@@ -30,22 +71,78 @@ export function Navbar() {
           aria-label="Main Navigation"
           className="hidden lg:flex items-center gap-5 xl:gap-8 text-xs font-semibold uppercase tracking-[0.12em] whitespace-nowrap"
         >
-          {siteConfig.navLinks.map((link) => (
-            <NavLink
-              key={link.to}
-              to={link.to}
-              end={link.end}
-              className={({ isActive }) =>
-                `relative py-1 whitespace-nowrap transition-colors ${
-                  isActive
-                    ? 'theme-accent-text after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-0.5 after:bg-[#9B1B1B]'
-                    : 'hover:opacity-70'
-                }`
-              }
-            >
-              {link.label}
-            </NavLink>
-          ))}
+          {siteConfig.navLinks.map((link) => {
+            if (link.hasDropdown) {
+              return (
+                <div
+                  key={link.to}
+                  className="relative"
+                  onMouseEnter={openServicesMenu}
+                  onMouseLeave={scheduleCloseServicesMenu}
+                  onFocus={openServicesMenu}
+                  onBlur={(e) => {
+                    if (!e.currentTarget.contains(e.relatedTarget)) {
+                      closeServicesImmediate();
+                    }
+                  }}
+                >
+                  <NavLink
+                    to={link.to}
+                    onClick={closeServicesImmediate}
+                    aria-haspopup="true"
+                    aria-expanded={servicesOpen}
+                    className={({ isActive }) =>
+                      `relative py-1 inline-flex items-center gap-1.5 whitespace-nowrap transition-colors ${
+                        isActive
+                          ? 'theme-accent-text after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-0.5 after:bg-[#9B1B1B]'
+                          : 'hover:opacity-70'
+                      }`
+                    }
+                  >
+                    <span>{link.label}</span>
+                    <svg
+                      className={`w-3 h-3 transition-transform duration-200 ${
+                        servicesOpen ? 'rotate-180 text-[#9B1B1B]' : ''
+                      }`}
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.2"
+                      viewBox="0 0 24 24"
+                      aria-hidden="true"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M19.5 8.25l-7.5 7.5-7.5-7.5"
+                      />
+                    </svg>
+                  </NavLink>
+
+                  <ServicesDropdown
+                    isOpen={servicesOpen}
+                    onClose={closeServicesImmediate}
+                  />
+                </div>
+              );
+            }
+
+            return (
+              <NavLink
+                key={link.to}
+                to={link.to}
+                end={link.end}
+                className={({ isActive }) =>
+                  `relative py-1 whitespace-nowrap transition-colors ${
+                    isActive
+                      ? 'theme-accent-text after:absolute after:left-0 after:right-0 after:-bottom-0.5 after:h-0.5 after:bg-[#9B1B1B]'
+                      : 'hover:opacity-70'
+                  }`
+                }
+              >
+                {link.label}
+              </NavLink>
+            );
+          })}
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">

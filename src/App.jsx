@@ -7,6 +7,8 @@ import { NotFoundPage } from "./pages/NotFoundPage";
 import { ProcessPage } from "./pages/ProcessPage";
 import { ProjectDetailPage } from "./pages/ProjectDetailPage";
 import { ProjectsPage } from "./pages/ProjectsPage";
+import { ServiceDetailPage } from "./pages/ServiceDetailPage";
+import { ServicesPage } from "./pages/ServicesPage";
 import { TestimonialsPage } from "./pages/TestimonialsPage";
 
 export default function App() {
@@ -16,10 +18,12 @@ export default function App() {
         <Route index element={<HomePage />} />
         <Route path="projects" element={<ProjectsPage />} />
         <Route path="projects/:projectId" element={<ProjectDetailPage />} />
+        <Route path="services" element={<ServicesPage />} />
+        <Route path="services/:serviceSlug" element={<ServiceDetailPage />} />
         <Route path="about" element={<AboutPage />} />
         {/* <Route path="process" element={<ProcessPage />} /> */}
         {/* <Route path="testimonials" element={<TestimonialsPage />} /> */}
-        {/* <Route path="contact" element={<ContactPage />} /> */}
+        <Route path="contact" element={<ContactPage />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
