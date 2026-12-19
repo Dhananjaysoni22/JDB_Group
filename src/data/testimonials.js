@@ -5,7 +5,7 @@ export const testimonialsData = [
     author: 'Vikram Singh Rathore',
     role: 'Homeowner, Jaipur',
     quote:
-      '“From our first site visit to final documentation, JDB Group maintained complete transparency. Their 24+ years of Jaipur expertise gave our family total peace of mind.”',
+      '“From our first site visit to final documentation, JDB Group maintained complete transparency. Their 25+ years of Jaipur expertise gave our family total peace of mind.”',
     image:
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=85',
   },
@@ -15,7 +15,7 @@ export const testimonialsData = [
     author: 'Rajeshwar Sharma',
     role: 'Partner Developer, Jaipur',
     quote:
-      '“JDB Group transformed our project positioning and delivered a complete sell-out well ahead of our projected timeline in Jaipur.”',
+      '“JDB Group transformed our project positioning and delivered a complete sell out well ahead of our projected timeline in Jaipur.”',
     image:
       'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=85',
   },
@@ -35,7 +35,7 @@ export const testimonialsData = [
     author: 'Kunal Mehta',
     role: 'Founder, Horizon Buildcon',
     quote:
-      '“From planning to sales strategy, JDB Group brought structure, creativity, and long-term vision to our development. Their strategic support added real value to the project.”',
+      '“From planning to sales strategy, JDB Group brought structure, creativity, and long term vision to our development. Their strategic support added real value to the project.”',
     image:
       'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=900&q=85',
   },
@@ -55,7 +55,7 @@ export const testimonialsData = [
     author: 'Rajesh Sharma',
     role: 'Director, Urban Crest Developers',
     quote:
-      "“JDB Group helped us with project positioning, branding, and strategic planning that completely changed our project's market response. Their approach is highly execution-focused.”",
+      "“JDB Group helped us with project positioning, branding, and strategic planning that completely changed our project's market response. Their approach is highly execution focused.”",
     image:
       'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85',
   },
@@ -65,13 +65,13 @@ export const testimonialsData = [
     author: 'Suresh Choudhary',
     role: 'Plot Investor, Jaipur',
     quote:
-      '“Their micro-market insight helped us invest in the right growth corridor of Jaipur. Clear titles, honest guidance, and smooth registration made all the difference.”',
+      '“Their micro market insight helped us invest in the right growth corridor of Jaipur. Clear titles, honest guidance, and smooth registration made all the difference.”',
     image:
       'https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=900&q=85',
   },
   {
     num: '08',
-    project: 'Multi-Project Sales Execution',
+    project: 'Multi Project Sales Execution',
     author: 'Amit Verma',
     role: 'Managing Partner, Skyline Realty',
     quote:

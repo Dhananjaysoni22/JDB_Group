@@ -1,14 +1,14 @@
-import { Link } from 'react-router-dom';
-import { siteConfig } from '../../data/siteConfig';
-import { Container } from '../ui/Container';
-import { HeritageCard } from '../ui/HeritageCard';
-import { RoyalOrnament } from '../ui/RoyalOrnament';
+import { Link } from "react-router-dom";
+import { siteConfig } from "../../data/siteConfig";
+import { Container } from "../ui/Container";
+import { HeritageCard } from "../ui/HeritageCard";
+import { RoyalOrnament } from "../ui/RoyalOrnament";
 
 export function ContactHeroSection({ onSelectIntent }) {
   const scrollToSection = (id) => {
     const el = document.getElementById(id);
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
+      el.scrollIntoView({ behavior: "smooth" });
     }
   };
 
@@ -16,7 +16,7 @@ export function ContactHeroSection({ onSelectIntent }) {
     if (onSelectIntent) {
       onSelectIntent(topicValue);
     }
-    scrollToSection('contact-form-section');
+    scrollToSection("contact-form-section");
   };
 
   return (
@@ -57,7 +57,7 @@ export function ContactHeroSection({ onSelectIntent }) {
         {/* Centered Editorial Masthead */}
         <div className="max-w-3xl mx-auto text-center space-y-3.5 animate-reveal">
           <h1 className="theme-display font-medium text-4xl sm:text-5xl lg:text-[3.5rem] leading-[1.06] tracking-[-0.015em] text-[#1A1615]">
-            Let&apos;s Build the Future of{' '}
+            Let&apos;s Build the Future of{" "}
             <span className="italic font-normal text-[#9B1B1B]">
               Real Estate Together
             </span>
@@ -119,7 +119,7 @@ export function ContactHeroSection({ onSelectIntent }) {
 
             <button
               type="button"
-              onClick={() => scrollToSection('office-map')}
+              onClick={() => scrollToSection("office-map")}
               className="mt-5 pt-3.5 border-t border-[#E6DFD7] w-full flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.15em] text-[#9B1B1B] hover:opacity-75 transition-opacity cursor-pointer"
             >
               <span>View Jaipur Map</span>
@@ -145,13 +145,15 @@ export function ContactHeroSection({ onSelectIntent }) {
 
               <p className="text-xs sm:text-[13.5px] leading-[1.7] text-white/85 font-light">
                 Partner with JDB Group for research-backed planning, brand
-                positioning, and end-to-end sales execution across Jaipur.
+                positioning, and end to end sales execution across Jaipur.
               </p>
             </div>
 
             <button
               type="button"
-              onClick={() => handleIntentClick('Project Positioning & Strategy')}
+              onClick={() =>
+                handleIntentClick("Project Positioning & Strategy")
+              }
               className="mt-5 pt-3.5 border-t border-white/20 w-full flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.15em] text-white hover:text-rose-100 transition-colors cursor-pointer"
             >
               <span>Start Mandate Inquiry</span>
@@ -188,15 +190,22 @@ export function ContactHeroSection({ onSelectIntent }) {
               </h2>
 
               <p className="text-xs sm:text-[13.5px] leading-[1.7] text-[#574F4D] font-light">
-                Schedule a private walkthrough of featured JDA-approved residences
-                including <strong className="font-medium text-[#1A1615]">KDMS Skywalk</strong>{' '}
-                and <strong className="font-medium text-[#1A1615]">Apna Aashiyana</strong>.
+                Schedule a private walkthrough of featured JDA-approved
+                residences including{" "}
+                <strong className="font-medium text-[#1A1615]">
+                  KDMS Skywalk
+                </strong>{" "}
+                and{" "}
+                <strong className="font-medium text-[#1A1615]">
+                  Apna Aashiyana
+                </strong>
+                .
               </p>
             </div>
 
             <button
               type="button"
-              onClick={() => handleIntentClick('Homebuyer Property Inquiry')}
+              onClick={() => handleIntentClick("Homebuyer Property Inquiry")}
               className="mt-5 pt-3.5 border-t border-[#E6DFD7] w-full flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.15em] text-[#9B1B1B] hover:opacity-75 transition-opacity cursor-pointer"
             >
               <span>Schedule Site Visit</span>

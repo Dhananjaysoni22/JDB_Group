@@ -1,22 +1,22 @@
 export const pillarsData = [
   {
     num: '01',
-    title: 'Strategic Expertise',
-    desc: "Backed by 24+ years in Jaipur's real estate market, decoding micro-market absorption, buyer behavior, and pricing architecture.",
+    title: 'Zero Legal Surprises',
+    desc: "100% JDA and RERA approved projects with verified clear titles so your family’s future stays completely secure.",
   },
   {
     num: '02',
-    title: 'Consulting-Driven Approach',
-    desc: 'Structured market research, product positioning, brand identity, and phase-wise sales planning prior to launch.',
+    title: 'Pre Vetted Developers',
+    desc: 'We only partner with trusted builders known for timely possession, quality construction, and clean track records.',
   },
   {
     num: '03',
-    title: 'Sales & Execution Excellence',
-    desc: 'Targeted lead generation, curated site visits, channel activation, and disciplined sales closures.',
+    title: 'High Growth Locations',
+    desc: 'Backed by 25+ years in Jaipur, we guide you toward corridors with real infrastructure and strong appreciation.',
   },
   {
     num: '04',
-    title: 'Premium Project Positioning',
-    desc: 'Crafting high-value offerings that command market respect and attract genuine end-users & investors.',
+    title: 'No Pressure Advice',
+    desc: 'No pushy sales calls. Just clear facts, honest comparisons, and the freedom to decide at your own pace.',
   },
 ];

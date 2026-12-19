@@ -1,23 +1,17 @@
-import { HeritageCard } from '../ui/HeritageCard';
-
 export function PillarCard({ pillar }) {
   return (
-    <HeritageCard className="p-7 sm:p-8 flex flex-col justify-between">
-      <div>
-        <div className="flex items-center justify-between mb-6">
-          <span className="theme-display text-3xl font-bold theme-accent-text">
-            {pillar.num}
-          </span>
-          <span className="h-px w-10 theme-accent-bg opacity-40" />
-        </div>
-        <h3 className="theme-display text-2xl font-semibold mb-3">{pillar.title}</h3>
-        <p className="text-sm theme-text-muted font-light leading-relaxed">
-          {pillar.desc}
-        </p>
-      </div>
-      <div className="mt-6 pt-4 border-t theme-border text-[10px] font-bold uppercase tracking-[0.18em] theme-accent-text">
-        JDB Advisory Pillar
-      </div>
-    </HeritageCard>
+    <article className="bg-white hover:bg-[#FBF9F6] transition-colors duration-300 p-8 sm:p-11 lg:p-12 group">
+      <span className="block theme-display text-sm sm:text-base tracking-wider text-[#B09579] group-hover:text-[#9B1B1B] transition-colors">
+        {pillar.num}
+      </span>
+
+      <h3 className="theme-display text-2xl sm:text-[1.95rem] font-normal text-[#1A1615] group-hover:text-[#9B1B1B] transition-colors mt-5 mb-3.5 leading-snug">
+        {pillar.title}
+      </h3>
+
+      <p className="text-sm sm:text-[15px] theme-text-muted font-light leading-[1.82] max-w-lg">
+        {pillar.desc}
+      </p>
+    </article>
   );
 }

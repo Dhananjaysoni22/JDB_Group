@@ -32,14 +32,16 @@ export function HeroSection() {
       id="home"
       className="relative overflow-hidden border-b theme-border theme-bg-primary py-10 sm:py-12 lg:py-14 animate-reveal"
     >
-      {/* Decorative Vertical Crimson Hairlines */}
+      {/* Decorative Vertical Hairlines (Centered in the Column Gutter) */}
       <div
-        className="pointer-events-none absolute inset-0 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 flex justify-between opacity-45"
+        className="pointer-events-none absolute inset-0 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 opacity-45"
         aria-hidden="true"
       >
-        <div className="w-px h-full bg-[#E6DFD7]" />
-        <div className="hidden lg:block w-px h-full bg-[#E6DFD7]" />
-        <div className="w-px h-full bg-[#E6DFD7]" />
+        <div className="relative w-full h-full flex justify-between">
+          <div className="w-px h-full bg-[#E6DFD7]" />
+          <div className="hidden lg:block absolute inset-y-0 left-[58%] w-px bg-[#E6DFD7]" />
+          <div className="w-px h-full bg-[#E6DFD7]" />
+        </div>
       </div>
 
       <Container className="relative z-10">
@@ -48,23 +50,22 @@ export function HeroSection() {
             <div className="inline-flex items-center gap-3">
               <span className="h-px w-10 bg-[#9B1B1B]" />
               <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#9B1B1B]">
-                Real Estate Strategic Partner • Jaipur
+                TRUSTED PROPERTY ADVISORS
               </span>
             </div>
 
             <h1 className="theme-display font-medium text-5xl sm:text-6xl lg:text-[4.5rem] leading-[1.06] tracking-[-0.015em] text-[#1A1615]">
-              Strategic Thinking.
+              Find Your Dream Space.
               <br />
               <span className="italic font-normal text-[#9B1B1B]">
-                Real Estate Success.
+                Invest With Confidence.
               </span>
             </h1>
 
             <p className="text-base sm:text-[17px] leading-[1.8] text-[#574F4D] font-light max-w-xl">
-              JDB Group partners with developers and builders across Jaipur to
-              plan, position, and scale market-ready real estate projects
-              through research-backed strategy, branding, and end-to-end sales
-              execution.
+              No legal risks. No endless site visits. Just 100% JDA & RERA
+              approved plots and homes across Jaipur, backed by honest pricing
+              and 25+ years of trust.
             </p>
 
             <RoyalOrnament variant="hero" />
@@ -144,7 +145,7 @@ export function HeroSection() {
                         {currentProject.name}
                       </span>
                       <span className="inline-block text-[10px] font-semibold uppercase tracking-[0.14em] text-rose-200 mt-1">
-                        Inspect Dossier →
+                        EXPLORE PROJECT →
                       </span>
                     </button>
 
@@ -189,7 +190,7 @@ export function HeroSection() {
               {/* Floating Heritage Seal */}
               <div className="absolute -bottom-1 -left-4 sm:-left-8 z-20 bg-white border border-[#9B1B1B]/25 rounded-2xl px-6 py-4 shadow-xl">
                 <p className="theme-display italic text-3xl font-semibold text-[#9B1B1B] leading-none">
-                  24+ Years
+                  25+ Years
                 </p>
                 <p className="text-[11px] uppercase tracking-[0.16em] text-[#574F4D] mt-1">
                   Jaipur Market Mastery

@@ -1,14 +1,14 @@
-import { Suspense, lazy } from 'react';
-import { Link } from 'react-router-dom';
-import { useModals } from '../../context/useModals';
-import { getPropertyStats, propertiesData } from '../../data/properties';
-import { Button } from '../ui/Button';
-import { Container } from '../ui/Container';
+import { Suspense, lazy } from "react";
+import { Link } from "react-router-dom";
+import { useModals } from "../../context/useModals";
+import { getPropertyStats, propertiesData } from "../../data/properties";
+import { Button } from "../ui/Button";
+import { Container } from "../ui/Container";
 
 const CityModelViewer = lazy(() =>
-  import('../domain/CityModelViewer').then((m) => ({
+  import("../domain/CityModelViewer").then((m) => ({
     default: m.CityModelViewer,
-  }))
+  })),
 );
 
 function ViewerFallback() {
@@ -34,9 +34,9 @@ export function ProjectsHeroSection() {
   const stats = getPropertyStats(propertiesData);
 
   const scrollToProjects = () => {
-    const el = document.getElementById('projects');
+    const el = document.getElementById("projects");
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
+      el.scrollIntoView({ behavior: "smooth" });
     }
   };
 
@@ -87,21 +87,24 @@ export function ProjectsHeroSection() {
 
             <div className="space-y-4 text-sm sm:text-base leading-[1.85] text-[#574F4D] font-light max-w-2xl">
               <p>
-                From gated luxury villas and master-planned JDA-approved townships to
-                contemporary urban apartments, explore the residential developments JDB
-                Group has strategically positioned, marketed, and delivered across
-                Jaipur.
+                From gated luxury villas and master planned JDA approved
+                townships to contemporary urban apartments, explore the
+                residential developments JDB Group has strategically positioned,
+                marketed, and delivered across Jaipur.
               </p>
             </div>
 
             {/* Royal Diamond Ornament Rule */}
-            <div className="flex flex-wrap items-center gap-3 pt-2" aria-hidden="true">
+            <div
+              className="flex flex-wrap items-center gap-3 pt-2"
+              aria-hidden="true"
+            >
               <span className="h-px w-12 bg-[#9B1B1B]/40" />
               <span className="w-2.5 h-2.5 border border-[#9B1B1B] rotate-45 flex items-center justify-center">
                 <span className="w-1 h-1 bg-[#9B1B1B]" />
               </span>
               <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9B1B1B]">
-                100% Sold-Out Record · Villas · Plots · Apartments
+                100% Sold Out Record · Villas · Plots · Apartments
               </span>
             </div>
 
@@ -115,7 +118,7 @@ export function ProjectsHeroSection() {
               </Button>
               <Button
                 variant="outline"
-                onClick={() => openConsultModal('Project Portfolio Inquiry')}
+                onClick={() => openConsultModal("Project Portfolio Inquiry")}
                 className="px-8 py-4 tracking-[0.18em]"
               >
                 Book Consultation

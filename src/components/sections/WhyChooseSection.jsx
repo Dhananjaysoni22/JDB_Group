@@ -1,6 +1,6 @@
-import { whyChoosePoints } from '../../data/aboutData';
-import { ArchFrame } from '../ui/ArchFrame';
-import { Container } from '../ui/Container';
+import { whyChoosePoints } from "../../data/aboutData";
+import { ArchFrame } from "../ui/ArchFrame";
+import { Container } from "../ui/Container";
 
 export function WhyChooseSection() {
   return (
@@ -20,14 +20,16 @@ export function WhyChooseSection() {
                 </span>
               </div>
               <h2 className="theme-display font-medium text-4xl sm:text-5xl leading-[1.12] text-[#1A1615] mb-5">
-                Why Choose <span className="italic text-[#9B1B1B]">JDB Group?</span>
+                Why Choose{" "}
+                <span className="italic text-[#9B1B1B]">JDB Group?</span>
               </h2>
               <p className="text-sm sm:text-base leading-[1.85] text-[#574F4D] font-light">
-                JDB Group combines strategic planning, real estate expertise, and
-                execution excellence to help developers build successful, market-ready,
-                and future-focused projects. Our approach focuses on strong project
-                positioning, impactful branding, and result-driven sales strategies that
-                create long-term value and sustainable business growth.
+                JDB Group combines strategic planning, real estate expertise,
+                and execution excellence to help developers build successful,
+                market ready, and future focused projects. Our approach focuses
+                on strong project positioning, impactful branding, and result
+                driven sales strategies that create long term value and
+                sustainable business growth.
               </p>
             </div>
 
@@ -63,7 +65,7 @@ export function WhyChooseSection() {
 
               <div className="mt-6 bg-[#9B1B1B] text-white rounded-2xl px-7 py-5 text-center shadow-lg">
                 <p className="theme-display italic text-2xl sm:text-3xl tracking-wide">
-                  Strategic. Reliable. Future-Ready.
+                  Strategic. Reliable. Future Ready.
                 </p>
               </div>
             </div>

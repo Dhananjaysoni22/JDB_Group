@@ -1,19 +1,19 @@
-import { Link } from 'react-router-dom';
-import { useModals } from '../../context/useModals';
-import { servicesData } from '../../data/servicesData';
-import { ServiceIcon } from '../layout/ServiceIcon';
-import { Button } from '../ui/Button';
-import { Container } from '../ui/Container';
+import { Link } from "react-router-dom";
+import { useModals } from "../../context/useModals";
+import { servicesData } from "../../data/servicesData";
+import { ServiceIcon } from "../layout/ServiceIcon";
+import { Button } from "../ui/Button";
+import { Container } from "../ui/Container";
 
 export function ServicesHeroSection() {
   const { openConsultModal } = useModals();
 
-  const totalLabel = String(servicesData.length).padStart(2, '0');
+  const totalLabel = String(servicesData.length).padStart(2, "0");
 
   const scrollToVertical = (slug) => {
     const el = document.getElementById(`service-${slug}`);
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
+      el.scrollIntoView({ behavior: "smooth" });
     }
   };
 
@@ -63,14 +63,17 @@ export function ServicesHeroSection() {
             </h1>
 
             <p className="text-sm sm:text-base leading-[1.85] text-[#574F4D] font-light max-w-2xl">
-              From exclusive residential sales mandates and open-market transactions
-              to business solutions, retail leasing, strategic land structuring, and
-              market research &amp; feasibility advisory—JDB Group delivers disciplined
-              execution across Jaipur.
+              From exclusive residential sales mandates and open market
+              transactions to business solutions, retail leasing, strategic land
+              structuring, and market research &amp; feasibility advisory JDB
+              Group delivers disciplined execution across Jaipur.
             </p>
 
             {/* Royal Diamond Ornament Rule */}
-            <div className="flex flex-wrap items-center gap-3 pt-1" aria-hidden="true">
+            <div
+              className="flex flex-wrap items-center gap-3 pt-1"
+              aria-hidden="true"
+            >
               <span className="h-px w-12 bg-[#9B1B1B]/40" />
               <span className="w-2.5 h-2.5 border border-[#9B1B1B] rotate-45 flex items-center justify-center">
                 <span className="w-1 h-1 bg-[#9B1B1B]" />
@@ -82,7 +85,9 @@ export function ServicesHeroSection() {
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-1">
               <Button
-                onClick={() => openConsultModal('Real Estate Advisory Services')}
+                onClick={() =>
+                  openConsultModal("Real Estate Advisory Services")
+                }
                 className="px-8 py-4 tracking-[0.18em]"
               >
                 Book Advisory Consultation

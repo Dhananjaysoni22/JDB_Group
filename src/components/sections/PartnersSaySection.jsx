@@ -1,15 +1,15 @@
-import { useState } from 'react';
-import { partnersData } from '../../data/aboutData';
-import { Container } from '../ui/Container';
-import { HeritageCard } from '../ui/HeritageCard';
-import { RoyalOrnament } from '../ui/RoyalOrnament';
+import { useState } from "react";
+import { partnersData } from "../../data/aboutData";
+import { Container } from "../ui/Container";
+import { HeritageCard } from "../ui/HeritageCard";
+import { RoyalOrnament } from "../ui/RoyalOrnament";
 
 export function PartnersSaySection() {
   const [activeIndex, setActiveIndex] = useState(0);
 
   const cyclePartner = (delta) => {
     setActiveIndex(
-      (prev) => (prev + delta + partnersData.length) % partnersData.length
+      (prev) => (prev + delta + partnersData.length) % partnersData.length,
     );
   };
 
@@ -37,11 +37,11 @@ export function PartnersSaySection() {
           <RoyalOrnament variant="editorial" className="mb-6" />
 
           <p className="text-sm sm:text-[15.5px] leading-[1.8] text-[#574F4D] font-light">
-            At JDB Group, our success is reflected through the trust and long-term
-            relationships we build with developers, investors, and real estate
-            partners. From strategic planning to execution support, we focus on
-            delivering measurable impact, market-driven solutions, and sustainable
-            project growth.
+            At JDB Group, our success is reflected through the trust and long
+            term relationships we build with developers, investors, and real
+            estate partners. From strategic planning to execution support, we
+            focus on delivering measurable impact, market driven solutions, and
+            sustainable project growth.
           </p>
         </header>
 
@@ -57,13 +57,13 @@ export function PartnersSaySection() {
                 style={
                   isSelected
                     ? {
-                        borderColor: '#9B1B1B',
-                        backgroundColor: 'rgba(253, 242, 242, 0.5)',
+                        borderColor: "#9B1B1B",
+                        backgroundColor: "rgba(253, 242, 242, 0.5)",
                       }
                     : undefined
                 }
                 className={`p-7 sm:p-8 cursor-pointer flex flex-col justify-between ${
-                  isSelected ? 'shadow-md' : ''
+                  isSelected ? "shadow-md" : ""
                 }`}
               >
                 <div>
@@ -74,11 +74,11 @@ export function PartnersSaySection() {
                     <span
                       className={`px-3 py-1 rounded-full text-[10px] font-semibold uppercase tracking-[0.16em] ${
                         isSelected
-                          ? 'bg-[#9B1B1B] text-white'
-                          : 'bg-[#F4EFEA] text-[#574F4D]'
+                          ? "bg-[#9B1B1B] text-white"
+                          : "bg-[#F4EFEA] text-[#574F4D]"
                       }`}
                     >
-                      {isSelected ? 'Featured' : 'Partner'}
+                      {isSelected ? "Featured" : "Partner"}
                     </span>
                   </div>
                   <p className="theme-display italic text-[22px] leading-[1.45] text-[#1A1615] mb-6">
@@ -89,7 +89,9 @@ export function PartnersSaySection() {
                   <h3 className="text-sm font-semibold text-[#1A1615]">
                     {partner.name}
                   </h3>
-                  <p className="text-xs text-[#574F4D] mt-0.5">{partner.role}</p>
+                  <p className="text-xs text-[#574F4D] mt-0.5">
+                    {partner.role}
+                  </p>
                 </div>
               </HeritageCard>
             );
@@ -107,8 +109,10 @@ export function PartnersSaySection() {
                 {current.quote}
               </blockquote>
               <p className="text-xs sm:text-sm font-semibold text-[#1A1615]">
-                {current.name} —{' '}
-                <span className="font-light text-[#574F4D]">{current.role}</span>
+                {current.name} —{" "}
+                <span className="font-light text-[#574F4D]">
+                  {current.role}
+                </span>
               </p>
             </div>
 

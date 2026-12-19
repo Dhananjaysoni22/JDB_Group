@@ -1,9 +1,9 @@
-import { Badge } from '../ui/Badge';
-import { HeritageCard } from '../ui/HeritageCard';
+import { Badge } from "../ui/Badge";
+import { HeritageCard } from "../ui/HeritageCard";
 
 export function PropertyCard({ property, onInspect }) {
   const fallbackSrc = `https://placehold.co/800x550/FDF2F2/9B1B1B?text=${encodeURIComponent(
-    property.name
+    property.name,
   )}`;
 
   return (
@@ -31,7 +31,9 @@ export function PropertyCard({ property, onInspect }) {
           <p className="text-[10px] font-bold uppercase tracking-[0.18em] theme-accent-text mb-1">
             {property.location}
           </p>
-          <h3 className="theme-display text-2xl font-semibold">{property.name}</h3>
+          <h3 className="theme-display text-2xl font-semibold">
+            {property.name}
+          </h3>
           <p className="text-xs theme-text-muted font-light leading-relaxed mt-2 line-clamp-2">
             {property.desc}
           </p>
@@ -39,7 +41,7 @@ export function PropertyCard({ property, onInspect }) {
       </div>
 
       <div className="px-5 sm:px-6 py-3.5 border-t theme-border flex items-center justify-between text-[11px] font-semibold uppercase tracking-[0.14em]">
-        <span>Project Dossier</span>
+        <span>EXPLORE PROJECT</span>
         <span className="theme-accent-text">Inspect →</span>
       </div>
     </HeritageCard>

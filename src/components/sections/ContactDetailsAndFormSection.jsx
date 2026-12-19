@@ -1,11 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
-import { siteConfig } from '../../data/siteConfig';
-import { ContactPageForm } from '../domain/ContactPageForm';
-import { Container } from '../ui/Container';
-import { HeritageCard } from '../ui/HeritageCard';
+import { useEffect, useRef, useState } from "react";
+import { siteConfig } from "../../data/siteConfig";
+import { ContactPageForm } from "../domain/ContactPageForm";
+import { Container } from "../ui/Container";
+import { HeritageCard } from "../ui/HeritageCard";
 
 export function ContactDetailsAndFormSection({ prefillTopic = null }) {
-  const [copyStatus, setCopyStatus] = useState('Copy Address');
+  const [copyStatus, setCopyStatus] = useState("Copy Address");
   const copyTimerRef = useRef(null);
 
   useEffect(() => {
@@ -19,24 +19,24 @@ export function ContactDetailsAndFormSection({ prefillTopic = null }) {
       if (navigator.clipboard?.writeText) {
         await navigator.clipboard.writeText(siteConfig.corporateAddress);
       } else {
-        const textArea = document.createElement('textarea');
+        const textArea = document.createElement("textarea");
         textArea.value = siteConfig.corporateAddress;
-        textArea.style.position = 'fixed';
-        textArea.style.opacity = '0';
+        textArea.style.position = "fixed";
+        textArea.style.opacity = "0";
         document.body.appendChild(textArea);
         textArea.focus();
         textArea.select();
-        document.execCommand('copy');
+        document.execCommand("copy");
         document.body.removeChild(textArea);
       }
-      setCopyStatus('Address Copied ✓');
+      setCopyStatus("Address Copied ✓");
     } catch {
-      setCopyStatus('Copy Unavailable');
+      setCopyStatus("Copy Unavailable");
     }
 
     if (copyTimerRef.current) clearTimeout(copyTimerRef.current);
     copyTimerRef.current = setTimeout(() => {
-      setCopyStatus('Copy Address');
+      setCopyStatus("Copy Address");
     }, 2500);
   };
 
@@ -63,14 +63,15 @@ export function ContactDetailsAndFormSection({ prefillTopic = null }) {
 
               <p className="text-sm sm:text-[15.5px] leading-[1.85] text-[#574F4D] font-light">
                 At JDB Group, we don&apos;t just deal in real estate, we help
-                developers, investors, and homebuyers create long-term value through
-                strategy, market intelligence, and execution-driven planning.
+                developers, investors, and homebuyers create long term value
+                through strategy, market intelligence, and execution driven
+                planning.
               </p>
               <p className="text-sm sm:text-[15.5px] leading-[1.85] text-[#574F4D] font-light">
-                From project positioning and branding to sales strategy and investment
-                guidance, our approach is built to transform real estate opportunities
-                into impactful developments with confidence, clarity, and lasting
-                growth.
+                From project positioning and branding to sales strategy and
+                investment guidance, our approach is built to transform real
+                estate opportunities into impactful developments with
+                confidence, clarity, and lasting growth.
               </p>
             </div>
 
@@ -240,7 +241,11 @@ export function ContactDetailsAndFormSection({ prefillTopic = null }) {
           {/* Right Column: Editorial Contact Us Form */}
           <div id="contact-form-section" className="lg:col-span-7 scroll-mt-24">
             <ContactPageForm
-              key={prefillTopic ? `${prefillTopic.value}-${prefillTopic.nonce}` : 'default'}
+              key={
+                prefillTopic
+                  ? `${prefillTopic.value}-${prefillTopic.nonce}`
+                  : "default"
+              }
               initialTopic={prefillTopic?.value || null}
             />
           </div>

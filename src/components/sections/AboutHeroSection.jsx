@@ -1,12 +1,12 @@
-import { Link } from 'react-router-dom';
-import { Button } from '../ui/Button';
-import { Container } from '../ui/Container';
+import { Link } from "react-router-dom";
+import { Button } from "../ui/Button";
+import { Container } from "../ui/Container";
 
 export function AboutHeroSection() {
   const scrollToSection = (id) => {
     const el = document.getElementById(id);
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
+      el.scrollIntoView({ behavior: "smooth" });
     }
   };
 
@@ -57,34 +57,37 @@ export function AboutHeroSection() {
 
             <div className="space-y-4 text-sm sm:text-base leading-[1.85] text-[#574F4D] font-light max-w-2xl">
               <p>
-                JDB Group was founded with a clear vision to bring strategic thinking,
-                market understanding, and execution excellence into modern real estate
-                development across Jaipur.
+                JDB Group was founded with a clear vision to bring strategic
+                thinking, market understanding, and execution excellence into
+                modern real estate development across Jaipur.
               </p>
             </div>
 
             {/* Royal Diamond Ornament Rule */}
-            <div className="flex flex-wrap items-center gap-3 pt-2" aria-hidden="true">
+            <div
+              className="flex flex-wrap items-center gap-3 pt-2"
+              aria-hidden="true"
+            >
               <span className="h-px w-12 bg-[#9B1B1B]/40" />
               <span className="w-2.5 h-2.5 border border-[#9B1B1B] rotate-45 flex items-center justify-center">
                 <span className="w-1 h-1 bg-[#9B1B1B]" />
               </span>
               <span className="text-xs font-semibold uppercase tracking-[0.18em] text-[#9B1B1B]">
-                Strategic · Reliable · Future-Ready
+                Strategic · Reliable · Future Ready
               </span>
             </div>
 
             {/* Action Buttons */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
               <Button
-                onClick={() => scrollToSection('about-contact-us')}
+                onClick={() => scrollToSection("about-contact-us")}
                 className="px-8 py-4 tracking-[0.18em]"
               >
                 Contact Us Today
               </Button>
               <Button
                 variant="outline"
-                onClick={() => scrollToSection('our-story')}
+                onClick={() => scrollToSection("our-story")}
                 className="px-8 py-4 tracking-[0.18em]"
               >
                 Read Our Story
@@ -103,7 +106,7 @@ export function AboutHeroSection() {
                   onError={(e) => {
                     e.currentTarget.onerror = null;
                     e.currentTarget.src =
-                      'https://placehold.co/1000x625/FDF2F2/9B1B1B?text=JDB+Group+Jaipur';
+                      "https://placehold.co/1000x625/FDF2F2/9B1B1B?text=JDB+Group+Jaipur";
                   }}
                   className="w-full h-full object-cover"
                 />
@@ -134,15 +137,15 @@ export function AboutHeroSection() {
                   </span>
                 </div>
                 <p className="theme-display italic text-xl sm:text-[1.35rem] leading-[1.38] text-[#1A1615]">
-                  “Transparency, innovation, and sustainable growth at the heart of
-                  every development.”
+                  “Transparency, innovation, and sustainable growth at the heart
+                  of every development.”
                 </p>
               </div>
 
               <div className="sm:col-span-5 bg-[#9B1B1B] text-white rounded-[1.25rem] p-5 sm:p-6 shadow-lg flex flex-col justify-between">
                 <div className="flex items-baseline justify-between gap-2">
                   <p className="theme-display italic text-4xl font-semibold leading-none">
-                    24+
+                    25+
                   </p>
                   <span className="text-[10px] uppercase tracking-[0.16em] text-white/80 font-semibold whitespace-nowrap">
                     Years

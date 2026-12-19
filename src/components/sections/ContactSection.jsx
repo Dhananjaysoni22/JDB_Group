@@ -1,9 +1,9 @@
-import { siteConfig } from '../../data/siteConfig';
-import { ConsultationForm } from '../domain/ConsultationForm';
-import { Container } from '../ui/Container';
-import { Section } from '../ui/Section';
+import { siteConfig } from "../../data/siteConfig";
+import { ConsultationForm } from "../domain/ConsultationForm";
+import { Container } from "../ui/Container";
+import { Section } from "../ui/Section";
 
-export function ContactSection({ variant = 'primary', bordered = false }) {
+export function ContactSection({ variant = "primary", bordered = false }) {
   return (
     <Section id="contact" variant={variant} bordered={bordered}>
       <Container>
@@ -12,7 +12,7 @@ export function ContactSection({ variant = 'primary', bordered = false }) {
           <div className="lg:col-span-5 bg-[#A61B1B] text-white p-8 sm:p-10 lg:p-12 flex flex-col justify-between gap-10">
             <div>
               <p className="text-[10.5px] font-bold uppercase tracking-[0.22em] text-white/80">
-                05 / Direct Advisory Desk
+                Direct Advisory Desk
               </p>
 
               <h2 className="theme-display font-medium text-4xl sm:text-[2.85rem] leading-[1.08] mt-4">
@@ -22,8 +22,9 @@ export function ContactSection({ variant = 'primary', bordered = false }) {
               </h2>
 
               <p className="text-sm sm:text-[15px] leading-[1.75] text-white/85 font-light mt-5 max-w-sm">
-                Speak directly with our senior real estate strategists in Jaipur for
-                project mandates, feasibility studies, or curated site visits.
+                Speak directly with our senior real estate strategists in Jaipur
+                for project mandates, feasibility studies, or curated site
+                visits.
               </p>
             </div>
 

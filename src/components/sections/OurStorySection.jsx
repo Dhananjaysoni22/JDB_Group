@@ -1,11 +1,11 @@
-import { aboutDisciplines } from '../../data/aboutData';
-import { Container } from '../ui/Container';
+import { aboutDisciplines } from "../../data/aboutData";
+import { Container } from "../ui/Container";
 
 export function OurStorySection() {
   const scrollToContact = () => {
-    const el = document.getElementById('about-contact-us');
+    const el = document.getElementById("about-contact-us");
     if (el) {
-      el.scrollIntoView({ behavior: 'smooth' });
+      el.scrollIntoView({ behavior: "smooth" });
     }
   };
 
@@ -26,7 +26,7 @@ export function OurStorySection() {
             </div>
 
             <h2 className="theme-display font-medium text-4xl sm:text-5xl leading-[1.12] text-[#1A1615]">
-              Shaping Impactful Developments{' '}
+              Shaping Impactful Developments{" "}
               <span className="italic text-[#9B1B1B]">
                 Designed for the Future
               </span>
@@ -35,9 +35,9 @@ export function OurStorySection() {
             {/* Editorial Pull Quote Box */}
             <blockquote className="bg-white border-l-2 border-[#9B1B1B] rounded-r-2xl p-6 sm:p-7 shadow-xs">
               <p className="theme-display italic text-2xl leading-[1.4] text-[#1A1615]">
-                “We believe successful real estate projects are not defined only by
-                construction, but by the planning, positioning, branding, and strategy
-                that shape them from the beginning.”
+                “We believe successful real estate projects are not defined only
+                by construction, but by the planning, positioning, branding, and
+                strategy that shape them from the beginning.”
               </p>
             </blockquote>
 
@@ -51,7 +51,7 @@ export function OurStorySection() {
                     onError={(e) => {
                       e.currentTarget.onerror = null;
                       e.currentTarget.src =
-                        'https://placehold.co/800x500/FDF2F2/9B1B1B?text=Our+Story';
+                        "https://placehold.co/800x500/FDF2F2/9B1B1B?text=Our+Story";
                     }}
                     className="w-full h-full object-cover"
                   />
@@ -63,30 +63,33 @@ export function OurStorySection() {
           {/* Right Long-Form Magazine Narrative */}
           <div className="lg:col-span-7 bg-white border border-[#E6DFD7] rounded-3xl p-7 sm:p-11 lg:p-14 shadow-xs space-y-6 text-[15.5px] sm:text-base leading-[1.9] text-[#574F4D] font-light">
             <p className="editorial-dropcap text-[#1A1615]">
-              With years of industry experience and deep knowledge of the Jaipur real
-              estate market, JDB Group works closely with developers and builders as a
-              strategic growth partner. We help transform ideas into market-ready
-              projects that are commercially strong, customer-focused, and built for
-              long-term success.
+              With years of industry experience and deep knowledge of the Jaipur
+              real estate market, JDB Group works closely with developers and
+              builders as a strategic growth partner. We help transform ideas
+              into market ready projects that are commercially strong, customer
+              focused, and built for long term success.
             </p>
 
             <p>
-              Our expertise includes strategic consulting, project planning, branding,
-              marketing, sales strategy, and end-to-end execution support—ensuring
-              every project is backed by the right direction and practical execution.
+              Our expertise includes strategic consulting, project planning,
+              branding, marketing, sales strategy, and end to end execution
+              support—ensuring every project is backed by the right direction
+              and practical execution.
             </p>
 
             <p>
-              At JDB Group, we understand that every project has its own vision and
-              potential. That&apos;s why we focus on research-driven planning, strong
-              market positioning, and result-oriented strategies that create value for
-              developers, investors, and homebuyers alike.
+              At JDB Group, we understand that every project has its own vision
+              and potential. That&apos;s why we focus on research driven
+              planning, strong market positioning, and result oriented
+              strategies that create value for developers, investors, and
+              homebuyers alike.
             </p>
 
             <p className="text-[#1A1615] font-normal">
-              What truly defines us is our commitment to transparency, innovation, and
-              sustainable growth. We don&apos;t just support projects, we help shape
-              impactful real estate developments designed for the future.
+              What truly defines us is our commitment to transparency,
+              innovation, and sustainable growth. We don&apos;t just support
+              projects, we help shape impactful real estate developments
+              designed for the future.
             </p>
 
             {/* Expertise Scope Tags */}

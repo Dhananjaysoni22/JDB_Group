@@ -1,8 +1,8 @@
-import { Link } from 'react-router-dom';
-import { useModals } from '../../context/useModals';
-import { Badge } from '../ui/Badge';
-import { Button } from '../ui/Button';
-import { Modal } from '../ui/Modal';
+import { Link } from "react-router-dom";
+import { useModals } from "../../context/useModals";
+import { Badge } from "../ui/Badge";
+import { Button } from "../ui/Button";
+import { Modal } from "../ui/Modal";
 
 export function ProjectDossierModal() {
   const { selectedProject, closeProjectModal, openConsultModal } = useModals();
@@ -12,7 +12,7 @@ export function ProjectDossierModal() {
   }
 
   const fallbackSrc = `https://placehold.co/800x500/FDF2F2/9B1B1B?text=${encodeURIComponent(
-    selectedProject.name
+    selectedProject.name,
   )}`;
 
   const handleInquire = () => {
@@ -22,7 +22,11 @@ export function ProjectDossierModal() {
   };
 
   return (
-    <Modal isOpen={Boolean(selectedProject)} onClose={closeProjectModal} maxWidthClass="max-w-xl">
+    <Modal
+      isOpen={Boolean(selectedProject)}
+      onClose={closeProjectModal}
+      maxWidthClass="max-w-xl"
+    >
       <div className="relative h-60 bg-[#F4EFEA]">
         <img
           src={selectedProject.image}
@@ -41,11 +45,15 @@ export function ProjectDossierModal() {
         >
           ✕
         </button>
-        <Badge className="absolute bottom-3.5 left-4">{selectedProject.status}</Badge>
+        <Badge className="absolute bottom-3.5 left-4">
+          {selectedProject.status}
+        </Badge>
       </div>
 
       <div className="p-6 sm:p-8 space-y-4">
-        <h3 className="theme-display text-3xl font-semibold">{selectedProject.name}</h3>
+        <h3 className="theme-display text-3xl font-semibold">
+          {selectedProject.name}
+        </h3>
         <p className="text-sm theme-text-muted font-light leading-relaxed">
           {selectedProject.desc}
         </p>
@@ -70,7 +78,7 @@ export function ProjectDossierModal() {
             onClick={closeProjectModal}
             className="px-5 py-3.5 theme-btn border theme-border text-xs font-semibold uppercase tracking-[0.14em] text-center hover:border-[#9B1B1B] hover:text-[#9B1B1B] transition-colors"
           >
-            Full Dossier →
+            EXPLORE PROJECT →
           </Link>
         </div>
       </div>
